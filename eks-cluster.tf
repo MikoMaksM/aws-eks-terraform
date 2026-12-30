@@ -2,7 +2,7 @@ module "eks" {
   source  = "terraform-aws-modules/eks/aws"
   version = "21.15.1"
 
-  name = "myapp-eks-cluste"
+  name = "myapp-eks-cluster"
   kubernetes_version = "1.33"
 
   subnet_ids = module.myapp-vpc.private_subnets
